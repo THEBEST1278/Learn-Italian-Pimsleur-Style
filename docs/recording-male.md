@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 704 recorded so far.
+For a man: these are the forms a man says. 0 of 719 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -904,3 +904,23 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `4f2d105995` | andrò | an-DRO | example for ò: I will go |  |
 | `361166b269` | più | pyu | name of ù (letter) |  |
 | `869900e058` | giù | ju | example for ù: down |  |
+
+## Short texts
+
+| File name | Italian | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `430e87c5cf` | aperto | a-PER-to | Signs in town: Open |  |
+| `79fea048ea` | oggi chiuso | OJ-ji KYU-zo | Signs in town: Closed today |  |
+| `268660a3e3` | uscita | u-SHI-ta | Signs in town: Exit |  |
+| `fb430e74e5` | farmacia | far-ma-CHI-a | Signs in town: Pharmacy |  |
+| `bdda240d35` | ciao! scusa, sono in ritardo. | CHA-o! SKU-za, SO-no in ri-TAR-do. | A friend who's late: Hi! Sorry, I'm late. |  |
+| `b26f387492` | piove molto. | PYO-ve MOL-to. | A friend who's late: It's raining a lot. |  |
+| `7e2347fbac` | sono sull'autobus. | SO-no sul-LAU-to-bus. | A friend who's late: I'm on the bus. |  |
+| `3f8542da1a` | arrivo al bar tra dieci minuti. | ar-RI-vo al bar tra DYE-chi mi-NU-ti. | A friend who's late: I'll be at the café in ten minutes. |  |
+| `c227471cfc` | ho molta fame! a dopo! | o MOL-ta FA-me! a DO-po! | A friend who's late: I'm very hungry! See you soon! |  |
+| `156c966629` | un giorno Anna è andata al mercato. | un JOR-no AN-na e an-DA-ta al mer-KA-to. | The lost wallet: One day Anna went to the market. |  |
+| `bddbe0dbc0` | all'improvviso ha detto: "dov'è il mio portafoglio?" | al-lim-prov-VI-zo a DET-to: "do-VE il MI-o por-ta-FOL-lyo?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `bcabde6e62` | era molto preoccupata. | E-ra MOL-to pre-ok-ku-PA-ta. | The lost wallet: She was very worried. |  |
+| `a9503eac54` | un uomo ha detto: "è il suo portafoglio?" | un WO-mo a DET-to: "e il SU-o por-ta-FOL-lyo?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `2f4782b6c7` | "sì! grazie!" ha detto Anna. | "si! GRAT-tsye!" a DET-to AN-na. | The lost wallet: “Yes! Thank you!” said Anna. |  |
+| `2d5d1ea193` | alla fine era contenta. "grazie a Dio!" | AL-la FI-ne E-ra kon-TEN-ta. "GRAT-tsye a DI-o!" | The lost wallet: In the end she was happy. “Thank God!” |  |

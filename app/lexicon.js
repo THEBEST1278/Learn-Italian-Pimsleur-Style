@@ -626,3 +626,28 @@ return {
   "all'improvviso": L('suddenly', ['suddenly']),
 };
 })();
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "Giulia": { en: "Giulia (a name)", match: ["giulia"] },
+  "insegnante": { en: "a teacher", match: ["a teacher"] },
+  "musica": { en: "music", match: ["music"] },
+  "tra": { en: "in (ten minutes)", match: ["in"] },
+  "molta": { en: "a lot of, very", match: ["very"] },
+  "vai": { en: "go!; you go", match: ["go"] },
+  "pane": { en: "bread", match: ["bread"] },
+  "latte": { en: "milk", match: ["milk"] },
+  "uova": { en: "eggs", match: ["eggs"] },
+  "comprare": { en: "to buy (non comprare: don't buy)", match: ["buy"] },
+  "pesce": { en: "fish", match: ["fish"] },
+  "Milano": { en: "Milan", match: ["milan"] },
+  "cibo": { en: "food", match: ["food"] },
+  "buono": { en: "good", match: ["good"] },
+  "amore": { en: "love, my love", match: [] },
+  "bevi": { en: "drink!; you drink", match: ["drink"] },
+  "tè": { en: "tea", match: ["tea"] },
+  "Anna": { en: "Anna (a name)", match: ["anna"] },
+  "detto": { en: "said (ha detto: he, she said)", match: ["said"] },
+  "uomo": { en: "a man", match: ["a man"] },
+  "suo": { en: "your (politely); his, her", match: ["your"] },
+});

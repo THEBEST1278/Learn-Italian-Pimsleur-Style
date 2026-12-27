@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 704 recorded so far.
+For a woman: these are the forms a woman says. 0 of 736 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -904,3 +904,40 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `4f2d105995` | andrò | an-DRO | example for ò: I will go |  |
 | `361166b269` | più | pyu | name of ù (letter) |  |
 | `869900e058` | giù | ju | example for ù: down |  |
+
+## Short texts
+
+| File name | Italian | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `430e87c5cf` | aperto | a-PER-to | Signs in town: Open |  |
+| `79fea048ea` | oggi chiuso | OJ-ji KYU-zo | Signs in town: Closed today |  |
+| `268660a3e3` | uscita | u-SHI-ta | Signs in town: Exit |  |
+| `fb430e74e5` | farmacia | far-ma-CHI-a | Signs in town: Pharmacy |  |
+| `15b443c67d` | ciao! mi chiamo Giulia. | CHA-o! mi KYA-mo JU-lya. | Giulia introduces herself: Hello! My name is Giulia. |  |
+| `8688830d0a` | abito a Roma. | A-bi-to a RO-ma. | Giulia introduces herself: I live in Rome. |  |
+| `512a0e7a49` | ho trent'anni e sono insegnante. | o tren-TAN-ni e SO-no in-se-NYAN-te. | Giulia introduces herself: I'm thirty, and I'm a teacher. |  |
+| `9b788fccaa` | sono sposata e ho due figli. | SO-no spo-ZA-ta e o DU-e FIL-li. | Giulia introduces herself: I'm married and I have two children. |  |
+| `cf82858576` | mi piace la musica. | mi PYA-che la MU-zi-ka. | Giulia introduces herself: I like music. |  |
+| `e220b748f3` | vai al mercato, per favore. | VA-i al mer-KA-to, per fa-VO-re. | A shopping list: Please go to the market. |  |
+| `8a4f80d060` | abbiamo bisogno di pane, latte e uova. | ab-BYA-mo bi-ZO-nyo di PA-ne, LAT-te e WO-va. | A shopping list: We need bread, milk and eggs. |  |
+| `8937e4a2f8` | e un chilo di pomodori. | e un KI-lo di po-mo-DO-ri. | A shopping list: And a kilo of tomatoes. |  |
+| `1e32081da9` | non comprare il pesce: è troppo caro. | non kom-PRA-re il PE-she: e TROP-po KA-ro. | A shopping list: Don't buy fish: it's too expensive. |  |
+| `17cdacba18` | grazie! a stasera. | GRAT-tsye! a sta-SE-ra. | A shopping list: Thank you! See you this evening. |  |
+| `c99f8e32aa` | ciao! adesso sono a Milano. | CHA-o! a-DES-so SO-no a mi-LA-no. | A message from Milan: Hi! I'm in Milan now. |  |
+| `d0cc0d4a84` | è la mia prima volta qui, è molto bello. | e la MI-a PRI-ma VOL-ta kwi, e MOL-to BEL-lo. | A message from Milan: This is my first time here, and it's very beautiful. |  |
+| `95db3cda98` | ieri sono andata al museo. | YE-ri SO-no an-DA-ta al mu-ZE-o. | A message from Milan: Yesterday I went to the museum. |  |
+| `18917f1e16` | il cibo è molto buono, e non è caro. | il CHI-bo e MOL-to BWO-no, e non e KA-ro. | A message from Milan: The food is very good, and it's not expensive. |  |
+| `3e91e4331c` | domani piove, quindi resto in albergo. | do-MA-ni PYO-ve, KWIN-di RE-sto in al-BER-go. | A message from Milan: Tomorrow it will rain, so I'm staying at the hotel. |  |
+| `08e698fab9` | mi manchi! | mi MAN-ki! | A message from Milan: I miss you! |  |
+| `3a4a0eb005` | ciao, amore! come stai oggi? | CHA-o, a-MO-re! KO-me STA-i OJ-ji? | A message from Grandma: Hello, my dear! How are you today? |  |
+| `8a2a455fc4` | tua mamma dice che hai la febbre. | TU-a MAM-ma DI-che ke A-i la FEB-bre. | A message from Grandma: Your mum says you have a fever. |  |
+| `093d51b427` | bevi il tè e dormi molto. | BE-vi il te e DOR-mi MOL-to. | A message from Grandma: Drink tea and sleep a lot. |  |
+| `dbb5c756cd` | domani non andare al lavoro. | do-MA-ni non an-DA-re al la-VO-ro. | A message from Grandma: Don't go to work tomorrow. |  |
+| `ba1656703c` | prego per te. | PRE-go per te. | A message from Grandma: I'm praying for you. |  |
+| `9c91f9f8c5` | guarisci presto! che Dio ti benedica! | gwa-RI-shi PRE-sto! ke DI-o ti be-ne-DI-ka! | A message from Grandma: Get well soon. God bless you! |  |
+| `156c966629` | un giorno Anna è andata al mercato. | un JOR-no AN-na e an-DA-ta al mer-KA-to. | The lost wallet: One day Anna went to the market. |  |
+| `bddbe0dbc0` | all'improvviso ha detto: "dov'è il mio portafoglio?" | al-lim-prov-VI-zo a DET-to: "do-VE il MI-o por-ta-FOL-lyo?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `bcabde6e62` | era molto preoccupata. | E-ra MOL-to pre-ok-ku-PA-ta. | The lost wallet: She was very worried. |  |
+| `a9503eac54` | un uomo ha detto: "è il suo portafoglio?" | un WO-mo a DET-to: "e il SU-o por-ta-FOL-lyo?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `2f4782b6c7` | "sì! grazie!" ha detto Anna. | "si! GRAT-tsye!" a DET-to AN-na. | The lost wallet: “Yes! Thank you!” said Anna. |  |
+| `2d5d1ea193` | alla fine era contenta. "grazie a Dio!" | AL-la FI-ne E-ra kon-TEN-ta. "GRAT-tsye a DI-o!" | The lost wallet: In the end she was happy. “Thank God!” |  |
